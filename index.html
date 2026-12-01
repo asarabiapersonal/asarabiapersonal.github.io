@@ -9,6 +9,19 @@
   <meta property="og:description" content="Programming projects, paintings, drawings, video, and music.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .hero-listening { display: flex; align-items: center; justify-content: center; gap: clamp(2rem, 7vw, 6rem); max-width: 100%; margin-bottom: 2rem; }
+    .hero-listening .hero-mark { margin: 0; }
+    .recent-playlists { width: min(100%, 21rem); padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); text-align: left; }
+    .recent-playlists h2 { font-size: 1rem; margin: 0 0 .65rem; }
+    .recent-playlists ol { margin: 0; padding: 0; list-style: none; }
+    .recent-playlists a { display: flex; align-items: center; gap: .75rem; padding: .3rem; color: var(--text); font-size: .9rem; line-height: 1.3; overflow-wrap: anywhere; }
+    .recent-playlists a:hover { background: var(--surface-2); }
+    .recent-playlists img { flex: none; }
+    @media (max-width: 600px) {
+      .hero-listening { flex-direction: column; width: 100%; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,8 +47,20 @@
     <section class="hero">
       <div class="container hero-center">
         <p class="eyebrow hero-tagline">Code · Art · Music · Film</p>
-        <div class="hero-mark">
-          <img src="assets/img/logo.svg" alt="" width="260" height="281">
+        <div class="hero-listening">
+          <div class="hero-mark">
+            <img src="assets/img/logo.svg" alt="" width="260" height="281">
+          </div>
+          <section class="recent-playlists" aria-labelledby="playlist-heading">
+            <h2 id="playlist-heading">Recently played on Spotify</h2>
+            <ol>
+                <li><a href="https://open.spotify.com/playlist/6eEzYxXHyS6oWp8ASeXCDO?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=6bc60901-f909-430b-99c0-0e96b1266c16"><img src="https://i.scdn.co/image/ab67616d000048516d8195570025f97b289bf2f7" alt="" width="36" height="36"><span>LOOKING FOR PEOPLE TO UNFOLLOW</span></a></li>
+                <li><a href="https://open.spotify.com/playlist/7buKPd96FHuU26IXNMDEAv?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=6bc60901-f909-430b-99c0-0e96b1266c16"><img src="https://mosaic.scdn.co/64/ab67616d0000485100702474f8e0e2b6155d48e3ab67616d000048514400af0debecb047939c9254ab67616d00004851d3de03550f715df1ea7e0c08ab67616d00004851ebcc3ef64dbef8acb47e2960" alt="" width="36" height="36"><span>The 1975 ( moods )</span></a></li>
+                <li><a href="https://open.spotify.com/playlist/4YdIGTynsLE8RK37avHEFM?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=6bc60901-f909-430b-99c0-0e96b1266c16"><img src="https://mosaic.scdn.co/64/ab67616d000048516be9bac15995f089579074deab67616d000048518392098a96a694c07b78333eab67616d00004851ea4c642d6f08639a4a700b72ab67616d00004851ef8833d0552c9b385a8427a5" alt="" width="36" height="36"><span>Give Up</span></a></li>
+                <li><a href="https://open.spotify.com/playlist/2ZJhQ5mGV6uklixRp70jfz?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=6bc60901-f909-430b-99c0-0e96b1266c16"><img src="https://mosaic.scdn.co/64/ab67616d00004851456b5c223b220f3bbbe9fa9fab67616d000048514d32eb25811626546abb3f1cab67616d00004851ac08bcc55e84eb03de752192ab67616d00004851d19a7b799e0dd231eb51c32a" alt="" width="36" height="36"><span>Still of Alters</span></a></li>
+                <li><a href="https://open.spotify.com/playlist/0HNV7oUbskNs0NVHRZI1Kl?utm_source=openai&amp;utm_medium=chatgpt&amp;go=1&amp;nap_web=1&amp;request_id=6bc60901-f909-430b-99c0-0e96b1266c16"><img src="https://i.scdn.co/image/ab67616d0000485149c7fa1a74c6b4a57c9007fe" alt="" width="36" height="36"><span>TesseracT – Altered State</span></a></li>
+            </ol>
+          </section>
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="projects.html">See projects <span class="arrow" aria-hidden="true">&rarr;</span></a>
